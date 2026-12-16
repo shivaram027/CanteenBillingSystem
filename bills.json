@@ -1,0 +1,24 @@
+[
+  {
+    "billId": "ORD-1001",
+    "studentName": "Kurremula Vaishnavi",
+    "items": [
+      {
+        "name": "Veg biryani",
+        "price": 120,
+        "quantity": 2,
+        "amount": 240
+      },
+      {
+        "name": "Masala dosa",
+        "price": 60,
+        "quantity": 1,
+        "amount": 60
+      }
+    ],
+    "subtotal": 300,
+    "gst": 15,
+    "total": 315,
+    "createdAt": "2026-12-15T16:26:24.280Z"
+  }
+]

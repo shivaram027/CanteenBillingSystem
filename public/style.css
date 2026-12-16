@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  background: #f5f6f8;
+}
+
+.container {
+  width: min(100%, 1050px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.panel {
+  padding: 14px;
+  background: #ededed;
+  border-radius: 14px;
+  min-width: 0;
+}
+
+.page-label {
+  margin: 0 0 10px;
+  color: #777;
+  font-size: 13px;
+}
+
+.browser-bar {
+  padding: 10px 12px;
+  color: #777;
+  font-family: monospace;
+  font-size: 13px;
+  background: white;
+  border: 1px solid #e1e1e1;
+  border-radius: 10px 10px 0 0;
+}
+
+.content {
+  min-height: 300px;
+  padding: 18px;
+  background: white;
+  border: 1px solid #e1e1e1;
+  border-top: 0;
+  border-radius: 0 0 10px 10px;
+}
+
+h1, h2 {
+  margin: 0 0 18px;
+  font-size: 20px;
+}
+
+h2 {
+  font-size: 19px;
+}
+
+form > label {
+  display: block;
+  margin: 12px 0 6px;
+  color: #777;
+  font-size: 13px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.menu-heading, .menu-row {
+  display: grid;
+  grid-template-columns: 1fr 65px;
+  align-items: center;
+  gap: 12px;
+}
+
+.menu-heading {
+  margin-top: 18px;
+  color: #777;
+  font-size: 13px;
+}
+
+.menu-row {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.menu-row input {
+  padding: 7px;
+}
+
+button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 11px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  background: #333;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.bill-title {
+  margin-bottom: 4px;
+}
+
+.muted {
+  color: #777;
+  font-size: 14px;
+}
+
+.bill-line, .total-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  font-size: 14px;
+}
+
+.bill-line span:last-child, .total-line span:last-child {
+  white-space: nowrap;
+}
+
+.bill-divider {
+  border: 0;
+  border-top: 1px solid #e5e5e5;
+}
+
+.total-line {
+  font-weight: bold;
+}
+
+.success {
+  margin-top: 18px;
+  color: #27834a;
+  font-size: 14px;
+}
+
+.error {
+  color: #c0392b;
+  font-size: 13px;
+}
+
+.new-order {
+  display: inline-block;
+  margin-top: 8px;
+  color: #376aa5;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geethanjali Canteen - Billing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="panel">
+      <p class="page-label">Input page</p>
+      <div class="browser-bar">localhost:3000/</div>
+      <div class="content">
+        <h1>Geethanjali canteen</h1>
+
+        <form id="billForm">
+          <label for="studentName">Student name</label>
+          <input id="studentName" type="text" placeholder="Enter student name" required>
+
+          <div class="menu-heading">
+            <span>Item</span>
+            <span>Qty</span>
+          </div>
+
+          <div class="menu-row">
+            <label for="biryaniQty">Veg biryani ₹120</label>
+            <input id="biryaniQty" type="number" min="0" max="100" value="0">
+          </div>
+
+          <div class="menu-row">
+            <label for="dosaQty">Masala dosa ₹60</label>
+            <input id="dosaQty" type="number" min="0" max="100" value="0">
+          </div>
+
+          <div class="menu-row">
+            <label for="teaQty">Tea ₹15</label>
+            <input id="teaQty" type="number" min="0" max="100" value="0">
+          </div>
+
+          <button type="submit" id="generateButton">Generate bill</button>
+        </form>
+        <p id="errorMessage" class="error" role="alert"></p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <p class="page-label">Output page</p>
+      <div class="browser-bar">localhost:3000/bill</div>
+      <div class="content" id="billOutput">
+        <h2>Your bill will appear here</h2>
+        <p class="muted">Enter the student name, choose quantities, and click Generate bill.</p>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
